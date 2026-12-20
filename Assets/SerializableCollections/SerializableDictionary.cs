@@ -42,10 +42,16 @@ namespace SerializableCollections
         [SerializeField, HideInInspector]
         int freeList;
 
+        [NonSerialized]
         int version; // version does not serialize
 
+        [NonSerialized]
         KeyCollection keys;
+
+        [NonSerialized]
         ValueCollection values;
+
+        [NonSerialized]
         object _syncRoot;
 
         // equality comparer is not serializable, use specified comparer.
